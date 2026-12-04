@@ -1,0 +1,23 @@
+.admin-collections-page { display: grid; align-content: start; gap: 1rem; }
+.admin-collection-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 0.9rem; }
+.admin-collection-card { display: grid; grid-template-columns: 84px minmax(0, 1fr) auto; align-items: center; gap: 0.8rem; padding: 0.9rem; border: 1px solid rgba(69, 46, 28, 0.1); border-radius: 12px; background: #fffdf9; box-shadow: 0 8px 26px rgba(60, 42, 28, 0.04); }
+.admin-collection-card > img, .admin-collection-image-empty { width: 84px; height: 84px; border-radius: 9px; object-fit: cover; background: #f0e9df; }
+.admin-collection-image-empty { display: grid; place-items: center; color: #947348; }
+.admin-collection-title { display: flex; justify-content: space-between; align-items: flex-start; gap: 0.4rem; }
+.admin-collection-title h2 { font-size: 1.12rem; }
+.admin-collection-copy p { margin: 0.25rem 0 0.45rem; color: #76695f; font-size: 0.81rem; }
+.admin-collection-copy small { color: #887a6f; font-size: 0.72rem; }
+.admin-collection-card .admin-row-actions { flex-direction: column; }
+.admin-collection-modal { max-width: 720px; }
+.admin-collection-products { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.4rem; max-height: 220px; overflow-y: auto; padding: 0.8rem; border: 1px solid #e4d9cc; border-radius: 8px; }
+.admin-collection-products legend { padding: 0 0.35rem; color: #5b4b3e; font-size: 0.8rem; font-weight: 700; }
+.admin-collection-products label { display: flex; align-items: flex-start; gap: 0.5rem; padding: 0.45rem; border-radius: 6px; background: #faf6f0; color: #44352a; font-size: 0.8rem; }
+.admin-collection-products label span { min-width: 0; }
+.admin-collection-products label small { display: block; color: #85786d; }
+.admin-collection-products p { grid-column: 1 / -1; color: #85786d; font-size: 0.82rem; }
+@media (max-width: 560px) {
+  .admin-collection-card { grid-template-columns: 62px minmax(0, 1fr); align-items: start; }
+  .admin-collection-card > img, .admin-collection-image-empty { width: 62px; height: 62px; }
+  .admin-collection-card .admin-row-actions { grid-column: 2; flex-direction: row; }
+  .admin-collection-products { grid-template-columns: 1fr; }
+}

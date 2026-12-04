@@ -1,0 +1,31 @@
+.admin-reports-page { display: grid; align-content: start; gap: 1rem; }
+.admin-report-actions { display: flex; align-items: flex-end; gap: 0.5rem; flex-wrap: wrap; }
+.admin-report-actions label { display: grid; gap: 0.3rem; color: #66564a; font-size: 0.75rem; font-weight: 700; }
+.admin-report-actions select { min-height: 38px; padding: 0 0.6rem; border: 1px solid #dfd4c7; border-radius: 7px; background: #fffdf9; color: #403126; }
+.admin-report-metrics { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0.75rem; }
+.admin-report-metrics article { display: grid; gap: 0.45rem; padding: 1rem; border: 1px solid rgba(69, 46, 28, 0.1); border-radius: 11px; background: #fffdf9; }
+.admin-report-metrics span { color: #807266; font-size: 0.76rem; }
+.admin-report-metrics strong { color: #38281d; font: 1.4rem Georgia, serif; }
+.admin-report-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.8rem; }
+.admin-report-panel { min-width: 0; padding: 1rem; border: 1px solid rgba(69, 46, 28, 0.1); border-radius: 11px; background: #fffdf9; }
+.admin-report-panel header { margin-bottom: 0.75rem; }
+.admin-report-panel h2 { font-size: 1.12rem; }
+.admin-report-panel header p { margin-top: 0.2rem; color: #85786d; font-size: 0.76rem; }
+.admin-report-months { display: grid; grid-template-columns: repeat(6, minmax(52px, 1fr)); gap: 0.55rem; min-height: 205px; align-items: end; }
+.admin-report-month { display: flex; min-width: 0; height: 100%; flex-direction: column; align-items: center; justify-content: flex-end; gap: 0.35rem; }
+.admin-report-bar-track { display: flex; width: 100%; height: 122px; align-items: flex-end; justify-content: center; border-bottom: 1px solid #e8dfd3; }
+.admin-report-bar-track span { display: block; width: min(42px, 70%); border-radius: 5px 5px 0 0; background: linear-gradient(180deg, #d6bd89, #8b6842); transition: height 220ms ease; }
+.admin-report-month strong { color: #58422e; font-size: 0.68rem; white-space: nowrap; }
+.admin-report-month small { color: #8d8177; font-size: 0.67rem; white-space: nowrap; }
+.admin-report-status-list, .admin-report-list { display: grid; }
+.admin-report-status-list > div, .admin-report-list > div { display: flex; justify-content: space-between; gap: 0.6rem; padding: 0.55rem 0; border-top: 1px solid #eee8df; color: #504136; font-size: 0.83rem; }
+.admin-report-list > div:first-child, .admin-report-status-list > div:first-child { border-top: 0; }
+.admin-report-list > div > span { min-width: 0; }
+.admin-report-list small { display: block; margin-top: 0.15rem; color: #86796f; font-size: 0.7rem; }
+.admin-report-list strong { flex: 0 0 auto; color: #5b422b; }
+@media (max-width: 900px) { .admin-report-metrics { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 650px) {
+  .admin-report-grid { grid-template-columns: 1fr; }
+  .admin-report-actions { width: 100%; }
+  .admin-report-actions .admin-button { flex: 1; justify-content: center; }
+}

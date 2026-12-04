@@ -1,0 +1,51 @@
+.admin-layout {
+  --admin-sidebar-width: 258px;
+  position: relative;
+  display: flex;
+  width: 100%;
+  height: 100vh;
+  height: 100dvh;
+  min-height: 100vh;
+  overflow: hidden;
+  background: #f6f2eb;
+}
+.admin-main {
+  flex: 1 1 auto;
+  min-width: 0;
+  min-height: 0;
+  padding: clamp(1rem, 2.4vw, 2.2rem);
+  overflow-x: hidden;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+.admin-workspace {
+  display: flex;
+  width: calc(100% - var(--admin-sidebar-width));
+  height: 100%;
+  min-width: 0;
+  min-height: 0;
+  flex: 1 1 auto;
+  flex-direction: column;
+  margin-left: var(--admin-sidebar-width);
+  overflow: hidden;
+}
+.admin-topbar { position: relative; z-index: 5; display: flex; min-height: 64px; align-items: center; justify-content: space-between; padding: 0 1.5rem; border-bottom: 1px solid #e8dfd2; background: #fff; color: #473326; }
+.admin-account-menu { position: relative; }
+.admin-account-trigger { display: flex; align-items: center; gap: .65rem; border: 0; background: transparent; color: inherit; cursor: pointer; text-align: left; }
+.admin-account-trigger img { width: 34px; height: 34px; border-radius: 50%; object-fit: cover; }
+.admin-account-trigger span { display: grid; font-weight: 650; }
+.admin-account-trigger small { color: #857463; font-size: .72rem; font-weight: 400; }
+.admin-account-dropdown { position: absolute; top: calc(100% + .5rem); right: 0; display: grid; min-width: 170px; padding: .4rem; border: 1px solid #e8dfd2; border-radius: 8px; background: #fff; box-shadow: 0 10px 30px #28190f22; }
+.admin-account-dropdown a, .admin-account-dropdown button { display: flex; gap: .5rem; padding: .65rem; border: 0; background: transparent; color: #473326; text-align: left; text-decoration: none; cursor: pointer; }
+.admin-profile-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 1rem; }
+.admin-profile-form { display: grid; gap: .9rem; padding: 1.2rem; }
+.admin-profile-form h2 { display: flex; align-items: center; gap: .5rem; margin: 0; }
+.admin-profile-form label { display: grid; gap: .35rem; color: #675443; font-size: .85rem; }
+.admin-profile-form input, .admin-profile-form select { min-width: 0; padding: .7rem; border: 1px solid #d8ccbb; border-radius: 6px; background: #fff; color: #33251c; }
+.admin-profile-form footer { display: flex; justify-content: flex-end; gap: .6rem; }
+.admin-page { max-width: 1500px; margin: 0 auto; }
+@media (max-width: 760px) {
+  .admin-layout { --admin-sidebar-width: 68px; }
+  .admin-profile-grid { grid-template-columns: 1fr; }
+  .admin-main { padding: 1rem 0.8rem 1.6rem; }
+}

@@ -1,0 +1,11 @@
+.admin-storefront-page { display: grid; align-content: start; gap: 1rem; }
+.admin-storefront-form { display: grid; gap: 0.9rem; }
+.admin-storefront-group { padding: 1rem; border: 1px solid rgba(69, 46, 28, 0.1); border-radius: 12px; background: #fffdf9; }
+.admin-storefront-group-heading { margin-bottom: 0.8rem; }
+.admin-storefront-group-heading h2 { margin-top: 0.15rem; font-size: 1.18rem; }
+.admin-storefront-preview { display: block; width: min(100%, 560px); max-height: 220px; margin-top: 0.8rem; border-radius: 9px; object-fit: cover; background: #f0e9df; }
+.admin-storefront-save { display: flex; justify-content: flex-end; }
+@media (max-width: 600px) {
+  .admin-storefront-group { padding: 0.8rem; }
+  .admin-storefront-save .admin-button { width: 100%; justify-content: center; }
+}

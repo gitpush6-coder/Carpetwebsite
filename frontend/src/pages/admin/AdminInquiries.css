@@ -1,0 +1,22 @@
+.admin-inquiries-page { display: grid; align-content: start; gap: 1rem; }
+.admin-inquiry-filter { display: flex; justify-content: space-between; align-items: flex-end; color: #817367; font-size: 0.84rem; }
+.admin-inquiry-filter label { display: grid; gap: 0.35rem; color: #5b4b3e; font-weight: 700; }
+.admin-inquiry-filter select { min-width: 160px; padding: 0.5rem 0.6rem; border: 1px solid #dfd4c7; border-radius: 7px; background: #fffdf9; color: #403126; }
+.admin-inquiry-table { border: 1px solid rgba(69, 46, 28, 0.1); border-radius: 12px; background: #fffdf9; }
+.admin-inquiry-status { display: inline-flex; padding: 0.25rem 0.55rem; border-radius: 999px; background: #f1e8dc; color: #675039; font-size: 0.72rem; font-weight: 700; white-space: nowrap; }
+.admin-inquiry-status.status-resolved { background: #e7f0e8; color: #406249; }
+.admin-inquiry-status.status-closed { background: #eee8e2; color: #685b50; }
+.admin-inquiry-status.status-in-progress { background: #f8efd9; color: #80602d; }
+.admin-inquiry-modal { max-width: 700px; }
+.admin-inquiry-details { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.7rem; margin: 0 0 1rem; }
+.admin-inquiry-details > div { padding: 0.7rem; border-radius: 8px; background: #f7f1e8; }
+.admin-inquiry-details dt { margin-bottom: 0.2rem; color: #806344; font-size: 0.68rem; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; }
+.admin-inquiry-details dd { margin: 0; color: #44352a; font-size: 0.85rem; white-space: pre-wrap; overflow-wrap: anywhere; }
+.admin-inquiry-details .admin-inquiry-message { grid-column: 1 / -1; }
+.admin-modal-actions .is-danger { display: inline-flex; align-items: center; gap: 0.3rem; margin-right: auto; padding: 0.45rem 0.65rem; }
+@media (max-width: 600px) {
+  .admin-inquiry-filter { align-items: flex-start; flex-direction: column; gap: 0.5rem; }
+  .admin-inquiry-details { grid-template-columns: 1fr; }
+  .admin-inquiry-details .admin-inquiry-message { grid-column: auto; }
+  .admin-modal-actions { flex-wrap: wrap; }
+}

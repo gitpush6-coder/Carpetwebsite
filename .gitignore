@@ -1,0 +1,80 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+coverage/
+.nyc_output/
+
+# Production builds
+dist/
+build/
+
+# Local environment files; keep only safe templates
+.env
+.env.*
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+**/.env
+**/.env.*
+!.env.example
+!**/.env.example
+
+# Local snapshots, extracted source archives, and archive files
+/backups/
+/zip_source/
+*.zip
+*.7z
+*.rar
+*.tar
+*.tar.gz
+
+# Database exports and local database files
+*.bson
+*.bson.gz
+*.dump
+*.sqlite
+*.db
+
+# Private keys and certificates
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Logs
+*.log
+*.log.*
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+
+# Internal project audit notes and generated reports
+/ADMIN_GAP_REPORT.md
+/ADMIN_MANAGEMENT_REPORT.md
+/ADMIN_PANEL_IMPLEMENTATION_REPORT.md
+/CODEX_PROJECT_CONTEXT.md
+/DATABASE_ATLAS_REPORT.md
+/DATABASE_MIGRATION_REPORT.md
+/FEATURE_COMPARISON.md
+/FINAL_PROJECT_REPORT.md
+/PERMANENT_DATA_PERSISTENCE_REPORT.md
+/PHASE_1_FRONTEND_REPORT.md
+/PROJECT_AUDIT.md
+/RECOVERY_REPORT.md
+/STOREFRONT_CONTENT_CLEANUP_REPORT.md
+/STOREFRONT_SYNC_REPORT.md
+/TESTING_REPORT.md
+
+# Editor / OS
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
